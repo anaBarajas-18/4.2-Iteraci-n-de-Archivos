@@ -1,0 +1,29 @@
+=== REPORTE DE NOMBRES ===
+Fecha de generación: 15/4/2026, 1:39:36 p.m.
+
+--- LISTA ORIGINAL ---
+1. Ana
+2. Lorena
+3. Josue
+4. Maria
+5. Roberto
+
+--- LISTA EN MAYÚSCULAS ---
+1. ANA
+2. LORENA
+3. JOSUE
+4. MARIA
+5. ROBERTO
+
+--- LISTA ORDENADA ALFABÉTICAMENTE ---
+1. Ana
+2. Josue
+3. Lorena
+4. Maria
+5. Roberto
+
+--- ESTADÍSTICAS ---
+Total de nombres: 5
+Nombre con mayor longitud: Roberto (7 caracteres)
+
+=== FIN DEL REPORTE ===
